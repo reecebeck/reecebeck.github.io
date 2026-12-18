@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: WPI Mechanical Engineering
+subtitle: mechanical engineering at oregon state
 
 profile:
   align: right
