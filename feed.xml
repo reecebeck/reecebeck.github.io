@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://reecebeck.github.io/feed.xml" rel="self" type="application/atom+xml"/><link href="https://reecebeck.github.io/" rel="alternate" type="text/html" hreflang="en"/><updated>2026-12-18T19:55:51+00:00</updated><id>https://reecebeck.github.io/feed.xml</id><title type="html">blank</title><subtitle>portfolio
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://reecebeck.github.io/feed.xml" rel="self" type="application/atom+xml"/><link href="https://reecebeck.github.io/" rel="alternate" type="text/html" hreflang="en"/><updated>2026-12-18T20:17:30+00:00</updated><id>https://reecebeck.github.io/feed.xml</id><title type="html">blank</title><subtitle>portfolio
 </subtitle><entry><title type="html">a post with image galleries</title><link href="https://reecebeck.github.io/blog/2024/photo-gallery/" rel="alternate" type="text/html" title="a post with image galleries"/><published>2024-12-04T01:59:00+00:00</published><updated>2024-12-04T01:59:00+00:00</updated><id>https://reecebeck.github.io/blog/2024/photo-gallery</id><content type="html" xml:base="https://reecebeck.github.io/blog/2024/photo-gallery/"><![CDATA[<p>The images in this post are all zoomable, arranged into different mini-galleries using different libraries.</p>
 <h2 id="lightbox2"><a href="https://lokeshdhakar.com/projects/lightbox2/">Lightbox2</a></h2>
 <p><a href="https://cdn.photoswipe.com/photoswipe-demo-images/photos/1/img-2500.jpg" data-lightbox="roadtrip"><img src="https://cdn.photoswipe.com/photoswipe-demo-images/photos/1/img-200.jpg"/></a>
@@ -75,7 +75,7 @@ Content 2
 <span class="cp">{%</span><span class="w"> </span><span class="nt">endtabs</span><span class="w"> </span><span class="cp">%}</span>
 </code></pre></div></div>
 <p>With this you can generate visualizations like:</p>
-<ul id="log" class="tab" data-tab="c8d65271-aa20-404f-8f09-3d3330bc4b86" data-name="log">
+<ul id="log" class="tab" data-tab="ea8f39e8-62d0-4f4e-b645-c4331241fcee" data-name="log">
 <li class="active" id="log-php">
 <a href="#">php </a>
 </li>
@@ -86,7 +86,7 @@ Content 2
 <a href="#">ruby </a>
 </li>
 </ul>
-<ul class="tab-content" id="c8d65271-aa20-404f-8f09-3d3330bc4b86" data-name="log">
+<ul class="tab-content" id="ea8f39e8-62d0-4f4e-b645-c4331241fcee" data-name="log">
 <li class="active">
 <div class="language-php highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nb">var_dump</span><span class="p">(</span><span class="s1">'hello'</span><span class="p">);</span>
 </code></pre></div></div>
@@ -101,7 +101,7 @@ Content 2
 </li>
 </ul>
 <h2 id="another-example">Another example</h2>
-<ul id="data-struct" class="tab" data-tab="b1d4127b-f242-45db-9054-65fe59b16111" data-name="data-struct">
+<ul id="data-struct" class="tab" data-tab="b79bdd5b-51a1-4fb5-ad3a-09187fd77c91" data-name="data-struct">
 <li class="active" id="data-struct-yaml">
 <a href="#">yaml </a>
 </li>
@@ -109,7 +109,7 @@ Content 2
 <a href="#">json </a>
 </li>
 </ul>
-<ul class="tab-content" id="b1d4127b-f242-45db-9054-65fe59b16111" data-name="data-struct">
+<ul class="tab-content" id="b79bdd5b-51a1-4fb5-ad3a-09187fd77c91" data-name="data-struct">
 <li class="active">
 <div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">hello</span><span class="pi">:</span>
   <span class="pi">-</span> <span class="s2">"</span><span class="s">whatsup"</span>
@@ -124,7 +124,7 @@ Content 2
 </li>
 </ul>
 <h2 id="tabs-for-something-else">Tabs for something else</h2>
-<ul id="something-else" class="tab" data-tab="81d89942-3cb0-4244-b593-66031bb2830c" data-name="something-else">
+<ul id="something-else" class="tab" data-tab="315b4504-4cad-4f1a-89bc-24c477fcf1da" data-name="something-else">
 <li class="active" id="something-else-text">
 <a href="#">text </a>
 </li>
@@ -135,7 +135,7 @@ Content 2
 <a href="#">list </a>
 </li>
 </ul>
-<ul class="tab-content" id="81d89942-3cb0-4244-b593-66031bb2830c" data-name="something-else">
+<ul class="tab-content" id="315b4504-4cad-4f1a-89bc-24c477fcf1da" data-name="something-else">
 <li class="active">
 <p>Regular text</p>
 </li>
