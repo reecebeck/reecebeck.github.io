@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: mechanical engineering at oregon state
+subtitle: Oregon State Mechanical Engineering
 
 profile:
   align: right
@@ -16,7 +16,7 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
  
-Avid Engineer and maker. Currently pursuing a double major at WPI in Mechanical and Electrical Engineering.
+Avid Engineer and maker. Currently studying mechanical engineering at OSU with a focus in Energy and Fluid systems.
 
 I refurbish and resell used silicon chip manufacturing equipment from silicon valley on my <a href="https://www.ebay.com/usr/rebe1269">ebay store</a>
 
