@@ -15,7 +15,7 @@ news: false # includes a list of news items
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
-
+ 
 Avid Engineer and maker. Currently pursuing a double major at WPI in Mechanical and Electrical Engineering.
 
 I refurbish and resell used silicon chip manufacturing equipment from silicon valley on my <a href="https://www.ebay.com/usr/rebe1269">ebay store</a>
