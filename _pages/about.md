@@ -16,8 +16,8 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
  
-Avid Engineer and maker. Currently studying mechanical engineering at OSU with a focus in Energy and Fluid systems.
+Avid Engineer and maker. Currently studying mechanical engineering at OSU with a focus in Energy & Fluid systems.
 
 I refurbish and resell used silicon chip manufacturing equipment from silicon valley on my <a href="https://www.ebay.com/usr/rebe1269">ebay store</a>
 
-I also play club lacrosse and I love to hike & be outside
+I also play club lacrosse and I love to hike and be outside
