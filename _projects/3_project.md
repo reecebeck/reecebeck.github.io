@@ -67,7 +67,7 @@ An earlier prototype is shown below in slow motion:
         playsinline
         style="width: 100%;">
         
-        <source src="{{ 'assets/video/Shooter_Prototype.mov' | relative_url }}" type="video/mp4">
+        <source src="{{ 'assets/video/Shooter_Prototype.mov' | relative_url }}" type="video/quicktime">
         Your browser does not support the video tag.
       </video>
 
