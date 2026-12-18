@@ -6,7 +6,7 @@ subtitle: Oregon State Mechanical Engineering
 
 profile:
   align: right
-  image: IMG_2014.jpg
+  image: IMG_2015.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>Oakland, California</p>
