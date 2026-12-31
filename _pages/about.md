@@ -18,6 +18,8 @@ social: true # includes social icons at the bottom of the page
  
 Avid Engineer and maker. Currently studying mechanical engineering at OSU with a focus in Energy & Fluid systems.
 
+Right now I'm working on Oregon State HALE's Daedalus - our liquid oxygen and kerosene fueled spaceshot rocket
+
 I refurbish and resell used silicon chip manufacturing equipment from silicon valley on my <a href="https://www.ebay.com/usr/rebe1269">ebay store</a>
 
 I also play club lacrosse and I love to hike and be outside
